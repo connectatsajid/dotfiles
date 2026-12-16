@@ -1,0 +1,4 @@
+config:
+  MD013: false # Line length 80 characters
+  MD033: false # no inline HTML
+  MD045: false # Image without alt text
