@@ -1,0 +1,6 @@
+
+{
+  "DnsOverHttpsMode": "secure",
+  "DnsOverHttpsTemplates": "https://anycast.dns1.nextdns.io/<id>/<name>'s%20Brave"
+}
+
