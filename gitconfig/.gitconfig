@@ -1,0 +1,36 @@
+[alias]
+	co = checkout
+	br = branch
+	ci = commit
+	st = status
+[pull]
+	rebase = true
+[init]
+	defaultBranch = master
+[gpg]
+  format = ssh
+[user]
+  signingkey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINT/bVw+MTYFuZjYsYk/zhBc1YC6KfbiFJ0jp7y47amf"
+	name = AbuTurab
+	email = 68259771+connectatsajid@users.noreply.github.com
+[commit]
+  gpgsign = true
+[core]
+	editor = nvim
+	pager = delta
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	pager = less -RX
+	navigate = true
+  width = variable
+	; dark = true # Commented for auto-detection
+  ; side-by-side = true
+  ; line-numbers = true
+[diff]
+	colorMoved = default     # highlights moved lines differently from add/remove
+	algorithm = histogram    # often cleaner diffs than the default
+[merge]
+	conflictStyle = zdiff3
+[alias]
+  ds = -c delta.side-by-side=true -c delta.line-numbers=true diff
