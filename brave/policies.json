@@ -40,7 +40,6 @@
   "BrowserAddPersonEnabled": false,
   "BrowserGuestModeEnabled": false,
   "DefaultBrowserSettingEnabled": false,
-  "BookmarkBarEnabled": true,
   "ShowHomeButton": true,
   "NewTabPageLocation": "about:blank",
   "DownloadRestrictions": 0,
