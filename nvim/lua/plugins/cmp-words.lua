@@ -17,10 +17,10 @@ return {
         },
       },
       sources = {
-        per_filetype = {
-          markdown = { inherit_defaults = true, "thesaurus" },
-          text = { inherit_defaults = true, "thesaurus" },
-        },
+        -- per_filetype = {
+        --   markdown = { inherit_defaults = true, "thesaurus" },
+        --   text = { inherit_defaults = true, "thesaurus" },
+        -- },
         providers = {
           thesaurus = {
             name = "blink-cmp-words",

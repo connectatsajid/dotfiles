@@ -54,3 +54,17 @@ vim.api.nvim_create_autocmd({ "BufNewFile", "BufReadPost" }, {
     end)
   end,
 })
+
+-- Run Python code from inside the Neovim
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "python",
+  callback = function(event)
+    vim.keymap.set("n", "<leader>rp", function()
+      vim.cmd.update() -- save if modified
+      Snacks.terminal({ "python3", vim.fn.expand("%:p") }, {
+        auto_close = false,
+        win = { position = "bottom", height = 0.5 },
+      })
+    end, { buffer = event.buf, desc = "Run Python file" })
+  end,
+})
